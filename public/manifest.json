@@ -1,0 +1,16 @@
+{
+  "short_name": "Expenses",
+  "name": "Expense Tracker",
+  "icons": [
+    {
+      "src": "/src/assets/images/expense_tracker_icon_1783371425476.jpg",
+      "type": "image/jpeg",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "display": "standalone",
+  "orientation": "portrait"
+}
